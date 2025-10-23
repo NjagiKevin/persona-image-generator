@@ -1,0 +1,30 @@
+# Airflow
+apache-airflow==2.8.1
+apache-airflow-providers-celery==3.5.1
+
+# ML Libraries
+torch==2.1.2
+torchvision==0.16.2
+diffusers==0.25.1
+transformers==4.37.2
+accelerate==0.26.1
+safetensors==0.4.2
+
+# InsightFace
+insightface==0.7.3
+onnxruntime==1.17.0
+onnxruntime-gpu==1.17.0
+
+# Computer Vision
+opencv-python==4.9.0.80
+opencv-contrib-python==4.9.0.80
+Pillow==10.2.0
+scikit-image==0.22.0
+
+# Utilities
+numpy==1.24.3
+pandas==2.0.3
+python-magic==0.4.27
+
+# Logging
+python-json-logger==2.0.7

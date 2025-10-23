@@ -1,0 +1,17 @@
+# FastAPI and server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# HTTP client
+requests==2.31.0
+httpx==0.26.0
+
+# File handling
+python-magic==0.4.27
+Pillow==10.2.0
+
+# Logging
+python-json-logger==2.0.7
